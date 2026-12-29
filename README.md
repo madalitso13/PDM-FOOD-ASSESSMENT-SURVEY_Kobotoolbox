@@ -1,4 +1,3 @@
-# PDM-FOOD-ASSESSMENT-SURVEY_Kobotoolbox
 # Post-Distribution Monitoring (PDM) – Fictional Food Assistance Programme
 
 ## Project Disclaimer
